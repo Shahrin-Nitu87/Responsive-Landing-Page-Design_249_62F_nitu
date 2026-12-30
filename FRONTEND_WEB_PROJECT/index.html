@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veltora — Modern Community & Growth Platform</title>
+  <meta
+    name="description"
+    content="Veltora helps membership organizations, associations, and ambitious teams unify community operations, analytics, and digital growth."
+  />
+
+ 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+ 
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+ 
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg site-navbar" id="mainNav" aria-label="Main navigation">
+      <div class="container">
+        
+        <a class="navbar-brand brand-mark" href="#home">
+          <svg class="brand-icon-svg" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="40" height="40" rx="10" fill="url(#veltoraGrad)" />
+            <path d="M11 13.5L18.2 27.5H21.8L29 13.5H24.6L20 22.8L15.4 13.5H11Z" fill="#FFFFFF" />
+            <circle cx="20" cy="11.5" r="2.2" fill="#DDD6FE" />
+            <defs>
+              <linearGradient id="veltoraGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8B5CF6" />
+                <stop offset="1" stop-color="#2E1860" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <span>Veltora</span>
+        </a>
+
+      
+        <input type="checkbox" id="nav-toggle" class="nav-toggle-check" aria-label="Toggle navigation menu" />
+        <label for="nav-toggle" class="nav-toggle-btn" aria-hidden="true">
+          <i class="bi bi-list"></i>
+        </label>
+
+        <div class="nav-menu-wrap">
+          <ul class="navbar-nav align-items-lg-center gap-lg-1 mb-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#features">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#community">Community</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#blog">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#pricing">Pricing</a>
+            </li>
+          </ul>
+          <div>
+            <a href="#registerModal" class="btn btn-purple btn-purple-sm w-100 w-lg-auto">
+              Register Now <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+   
+    <section id="home" class="hero-section">
+      <div class="container">
+        
+        <input type="radio" name="hero-slider" id="hero-slide-1" class="css-slider-radio" checked />
+        <input type="radio" name="hero-slider" id="hero-slide-2" class="css-slider-radio" />
+        <input type="radio" name="hero-slider" id="hero-slide-3" class="css-slider-radio" />
+
+        <div class="css-slides">
+         
+          <div class="css-slide slide-1">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-7">
+                <span class="eyebrow-badge">
+                  <i class="bi bi-stars"></i> Trusted by 500+ organizations
+                </span>
+                <h1 class="hero-title">
+                  Lessons and insights
+                  <span class="highlight">from 8 years</span>
+                </h1>
+                <p class="hero-lead">
+                  Where to scale your digital presence with clarity—turning communities, memberships, and analytics into measurable long-term growth.
+                </p>
+                <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+                  <a href="#registerModal" class="btn btn-purple">Register</a>
+                  <a href="#features" class="btn btn-purple-outline">Explore Platform</a>
+                </div>
+              </div>
+              <div class="col-lg-5">
+                <div class="hero-visual-wrap">
+                  <img
+                    src="assets/images/hero-illustration.jpg"
+                    alt="Veltora analytics and community management dashboard illustration"
+                    class="hero-illustration"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+        
+          <div class="css-slide slide-2">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-7">
+                <span class="eyebrow-badge">
+                  <i class="bi bi-lightning-charge"></i> Unified Automation
+                </span>
+                <h2 class="hero-title">
+                  Powering growth
+                  <span class="highlight">across communities</span>
+                </h2>
+                <p class="hero-lead">
+                  Streamline renewals, event registrations, and member insights from one calm, thoughtfully crafted workspace built for modern teams.
+                </p>
+                <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+                  <a href="#demoModal" class="btn btn-purple">
+                    Get a Demo <i class="bi bi-arrow-right"></i>
+                  </a>
+                  <a href="#community" class="btn btn-purple-outline">See Use Cases</a>
+                </div>
+              </div>
+              <div class="col-lg-5">
+                <div class="hero-visual-wrap">
+                  <img
+                    src="assets/images/feature-analytics.svg"
+                    alt="Team collaborating on Veltora community dashboard"
+                    class="hero-illustration"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+         
+          <div class="css-slide slide-3">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-7">
+                <span class="eyebrow-badge">
+                  <i class="bi bi-shield-check"></i> Enterprise Ready
+                </span>
+                <h2 class="hero-title">
+                  Built for clarity
+                  <span class="highlight">and lasting scale</span>
+                </h2>
+                <p class="hero-lead">
+                  Deliver effortless mobile experiences, secure member portals, and executive reporting without adding engineering overhead.
+                </p>
+                <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+                  <a href="#registerModal" class="btn btn-purple">Start Free Trial</a>
+                  <a href="#blog" class="btn btn-purple-outline">Read Insights</a>
+                </div>
+              </div>
+              <div class="col-lg-5">
+                <div class="hero-visual-wrap">
+                  <img
+                    src="assets/images/feature-mobile.jpg"
+                    alt="Veltora mobile app and member security interface"
+                    class="hero-illustration"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="css-slider-dots" role="tablist" aria-label="Hero slide controls">
+          <label for="hero-slide-1" class="css-slider-dot" title="Slide 1"></label>
+          <label for="hero-slide-2" class="css-slider-dot" title="Slide 2"></label>
+          <label for="hero-slide-3" class="css-slider-dot" title="Slide 3"></label>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section-pad-sm bg-white" aria-label="Our clients">
+      <div class="container text-center">
+        <h2 class="section-title">Our Clients</h2>
+        <p class="section-subtitle mx-auto">
+          We have been working with some Fortune 500+ clients and global community leaders
+        </p>
+
+        <div class="clients-row">
+         
+          <div class="client-logo-item" title="Aetheris">
+            <svg width="42" height="36" viewBox="0 0 42 36" fill="currentColor" aria-label="Aetheris">
+              <path d="M21 2L36 30H29.5L21 14L12.5 30H6L21 2Z" />
+              <circle cx="21" cy="28" r="4" />
+            </svg>
+          </div>
+        
+          <div class="client-logo-item" title="Kovex">
+            <svg width="42" height="34" viewBox="0 0 42 34" fill="currentColor" aria-label="Kovex">
+              <rect x="4" y="5" width="12" height="24" rx="3" />
+              <rect x="20" y="5" width="18" height="10" rx="3" />
+              <rect x="20" y="19" width="18" height="10" rx="3" opacity="0.7" />
+            </svg>
+          </div>
+       
+          <div class="client-logo-item" title="Solstice">
+            <svg width="44" height="32" viewBox="0 0 44 32" fill="currentColor" aria-label="Solstice">
+              <circle cx="14" cy="16" r="10" />
+              <circle cx="28" cy="16" r="10" opacity="0.55" />
+            </svg>
+          </div>
+         
+          <div class="client-logo-item" title="Luminary">
+            <svg width="86" height="28" viewBox="0 0 86 28" fill="currentColor" aria-label="Luminary">
+              <text x="2" y="21" font-family="Inter, sans-serif" font-weight="800" font-size="19" letter-spacing="0.06em">LUMINA</text>
+            </svg>
+          </div>
+         
+          <div class="client-logo-item" title="Orbital">
+            <svg width="38" height="34" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="3.5" aria-label="Orbital">
+              <ellipse cx="19" cy="17" rx="14" ry="7" transform="rotate(-22 19 17)" />
+              <circle cx="19" cy="17" r="4" fill="currentColor" stroke="none" />
+            </svg>
+          </div>
+        
+          <div class="client-logo-item" title="Meridian">
+            <svg width="38" height="34" viewBox="0 0 38 34" fill="currentColor" aria-label="Meridian">
+              <polygon points="19,2 34,11 34,23 19,32 4,23 4,11" opacity="0.9" />
+              <polygon points="19,9 27,14 27,20 19,25 11,20 11,14" fill="#FFFFFF" />
+            </svg>
+          </div>
+         
+          <div class="client-logo-item" title="Cadenza">
+            <svg width="42" height="32" viewBox="0 0 42 32" fill="currentColor" aria-label="Cadenza">
+              <path d="M5 10C5 6.686 7.686 4 11 4H25C28.314 4 31 6.686 31 10V11H11C10.448 11 10 11.448 10 12V20C10 20.552 10.448 21 11 21H31V22C31 25.314 28.314 28 25 28H11C7.686 28 5 25.314 5 22V10Z" />
+              <rect x="26" y="13" width="11" height="6" rx="2" opacity="0.7" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="community" class="section-pad-sm bg-white">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title mx-auto" style="max-width: 560px;">
+            Manage your entire community in a single system
+          </h2>
+          <p class="section-subtitle mx-auto mb-0">
+            Who is Veltora suitable for?
+          </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          
+          <div class="col-md-6 col-lg-4">
+            <article class="community-card">
+              <div class="community-icon-badge" aria-hidden="true">
+                <i class="bi bi-people"></i>
+              </div>
+              <h3>Membership<br />Organisations</h3>
+              <p>
+                Our membership management platform provides full automation of membership renewals, member portals, and recurring payments.
+              </p>
+            </article>
+          </div>
+
+         
+          <div class="col-md-6 col-lg-4">
+            <article class="community-card">
+              <div class="community-icon-badge" aria-hidden="true">
+                <i class="bi bi-buildings"></i>
+              </div>
+              <h3>National<br />Associations</h3>
+              <p>
+                Bring regional chapters together with standardized compliance workflows, unified directories, and automated fee collection.
+              </p>
+            </article>
+          </div>
+
+        
+          <div class="col-md-6 col-lg-4">
+            <article class="community-card">
+              <div class="community-icon-badge" aria-hidden="true">
+                <i class="bi bi-diagram-3"></i>
+              </div>
+              <h3>Clubs And<br />Groups</h3>
+              <p>
+                Simplify event scheduling, attendance tracking, and member communications so your leadership team can focus on community impact.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+ 
+    <section id="features" class="section-pad bg-white">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="feature-img-box">
+              <img
+                src="assets/images/feature-analytics.svg"
+                alt="Illustration of team managing community analytics dashboards"
+              />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="feature-copy-wrap ps-lg-4">
+              <h2 class="feature-copy-title">
+                The unseen impact of three years scaling with Veltora
+              </h2>
+              <p class="feature-copy-text">
+                Modern organizations lose hundreds of hours every quarter juggling disconnected spreadsheets, email lists, and payment gateways. Veltora unifies your operations into a single intuitive dashboard—giving leaders real-time visibility into member engagement, retention trends, and revenue velocity so every strategic decision is backed by clear data.
+              </p>
+              <a href="#storyModal" class="btn btn-purple">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="stats-section" aria-label="Platform achievements">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <h2 class="section-title mb-2">
+              Helping a local
+              <span class="text-purple d-block">business reinvent itself</span>
+            </h2>
+            <p class="mb-0">
+              We reached here with our hard work, dedication, and partner trust.
+            </p>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-4">
+              <div class="col-sm-6">
+                <div class="stat-item">
+                  <div class="stat-icon" aria-hidden="true">
+                    <i class="bi bi-people-fill"></i>
+                  </div>
+                  <div>
+                    <p class="stat-number">2,245,341</p>
+                    <p class="stat-label">Members</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="stat-item">
+                  <div class="stat-icon" aria-hidden="true">
+                    <i class="bi bi-collection-fill"></i>
+                  </div>
+                  <div>
+                    <p class="stat-number">46,328</p>
+                    <p class="stat-label">Clubs</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="stat-item">
+                  <div class="stat-icon" aria-hidden="true">
+                    <i class="bi bi-calendar2-check-fill"></i>
+                  </div>
+                  <div>
+                    <p class="stat-number">828,867</p>
+                    <p class="stat-label">Event Bookings</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="stat-item">
+                  <div class="stat-icon" aria-hidden="true">
+                    <i class="bi bi-credit-card-2-front-fill"></i>
+                  </div>
+                  <div>
+                    <p class="stat-number">1,926,436</p>
+                    <p class="stat-label">Payments</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="section-pad bg-white">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="feature-img-box">
+              <img
+                src="assets/images/feature-mobile.jpg"
+                alt="Illustration of sleek mobile interface and secure footer design"
+              />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="feature-copy-wrap ps-lg-4">
+              <h2 class="feature-copy-title">
+                How to design your site experience like we did
+              </h2>
+              <p class="feature-copy-text">
+                Thoughtful UX extends down to every mobile screen, authentication flow, and footer link. With accessible color contrast, clear navigation hierarchies, and enterprise-grade security built right in, your members feel confident from their very first visit—turning casual browsers into engaged advocates across desktop and mobile devices.
+              </p>
+              <a href="#demoModal" class="btn btn-purple">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="testimonial-section" aria-label="Customer testimonial">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-4">
+            <div class="testimonial-visual-card">
+              <img
+                src="assets/images/testimonial-feature.jpg"
+                alt="Abstract purple geometric sculpture representing Veltora partner brand"
+              />
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <blockquote class="testimonial-quote">
+              “Transitioning our regional clubs onto Veltora transformed how our entire association operates. From automated annual renewals to crystal-clear financial reporting, tasks that used to take days now happen in minutes. Our committees finally spend less time wrestling with admin tools and far more time growing our sport and welcoming new members across every region.”
+            </blockquote>
+            <h3 class="testimonial-author">Tim Smith</h3>
+            <p class="testimonial-role">British Dragon Boat Racing Association</p>
+
+            <div class="testimonial-logos-row">
+              <span class="mini-logo-item" title="Aetheris">
+                <svg width="32" height="28" viewBox="0 0 42 36" fill="currentColor" aria-hidden="true">
+                  <path d="M21 2L36 30H29.5L21 14L12.5 30H6L21 2Z" />
+                  <circle cx="21" cy="28" r="4" />
+                </svg>
+              </span>
+              <span class="mini-logo-item" title="Kovex">
+                <svg width="32" height="26" viewBox="0 0 42 34" fill="currentColor" aria-hidden="true">
+                  <rect x="4" y="5" width="12" height="24" rx="3" />
+                  <rect x="20" y="5" width="18" height="10" rx="3" />
+                  <rect x="20" y="19" width="18" height="10" rx="3" opacity="0.7" />
+                </svg>
+              </span>
+              <span class="mini-logo-item" title="Solstice">
+                <svg width="34" height="24" viewBox="0 0 44 32" fill="currentColor" aria-hidden="true">
+                  <circle cx="14" cy="16" r="10" />
+                  <circle cx="28" cy="16" r="10" opacity="0.55" />
+                </svg>
+              </span>
+              <span class="mini-logo-item" title="Luminary">
+                <svg width="68" height="22" viewBox="0 0 86 28" fill="currentColor" aria-hidden="true">
+                  <text x="2" y="21" font-family="Inter, sans-serif" font-weight="800" font-size="19" letter-spacing="0.06em">LUMINA</text>
+                </svg>
+              </span>
+              <span class="mini-logo-item" title="Orbital">
+                <svg width="30" height="26" viewBox="0 0 38 34" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true">
+                  <ellipse cx="19" cy="17" rx="14" ry="7" transform="rotate(-22 19 17)" />
+                  <circle cx="19" cy="17" r="4" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <span class="mini-logo-item" title="Meridian">
+                <svg width="30" height="26" viewBox="0 0 38 34" fill="currentColor" aria-hidden="true">
+                  <polygon points="19,2 34,11 34,23 19,32 4,23 4,11" />
+                </svg>
+              </span>
+
+              <a href="#storyModal" class="link-purple ms-lg-2">
+                Meet all customers <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="blog" class="section-pad bg-white">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">Caring is the new marketing</h2>
+          <p class="section-subtitle mx-auto mb-0">
+            The Veltora blog is the best place to read about the latest membership insights, trends and more. See who is joining the community and how teams are scaling their revenue.
+          </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+        
+          <div class="col-md-6 col-lg-4">
+            <article class="blog-card">
+              <div class="blog-img-wrap">
+                <img
+                  src="assets/images/blog-1.jpg"
+                  alt="Executives reviewing streamlined safeguarding workflows on a laptop"
+                />
+              </div>
+              <div class="blog-overlay-box">
+                <h3 class="blog-overlay-title">
+                  Creating Streamlined Safeguarding Processes with OneRen
+                </h3>
+                <div>
+                  <a href="#storyModal" class="link-purple">
+                    Readmore <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        
+          <div class="col-md-6 col-lg-4">
+            <article class="blog-card">
+              <div class="blog-img-wrap">
+                <img
+                  src="assets/images/blog-2.jpg"
+                  alt="Manager working on member governance strategy in modern office"
+                />
+              </div>
+              <div class="blog-overlay-box">
+                <h3 class="blog-overlay-title">
+                  What are your safeguarding responsibilities and how can you manage them?
+                </h3>
+                <div>
+                  <a href="#storyModal" class="link-purple">
+                    Readmore <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="blog-card">
+              <div class="blog-img-wrap">
+                <img
+                  src="assets/images/blog-3.jpg"
+                  alt="Minimalist executive laptop setup for membership strategy"
+                />
+              </div>
+              <div class="blog-overlay-box">
+                <h3 class="blog-overlay-title">
+                  Revamping the Membership Model with Triathlon Australia
+                </h3>
+                <div>
+                  <a href="#storyModal" class="link-purple">
+                    Readmore <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="pricing" class="cta-section">
+      <div class="container">
+        <span class="eyebrow-badge">
+          <i class="bi bi-rocket-takeoff"></i> Ready to elevate your workflow?
+        </span>
+        <h2 class="cta-headline">
+          Build a stronger, smarter community platform today.
+        </h2>
+        <a href="#demoModal" class="btn btn-purple px-4 py-3">
+          Get a Demo <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="row g-5">
+     
+        <div class="col-lg-4">
+          <a class="brand-mark footer-brand" href="#home">
+            <svg class="brand-icon-svg" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="url(#veltoraFooterGrad)" />
+              <path d="M11 13.5L18.2 27.5H21.8L29 13.5H24.6L20 22.8L15.4 13.5H11Z" fill="#FFFFFF" />
+              <circle cx="20" cy="11.5" r="2.2" fill="#DDD6FE" />
+              <defs>
+                <linearGradient id="veltoraFooterGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#A78BFA" />
+                  <stop offset="1" stop-color="#6D28D9" />
+                </linearGradient>
+              </defs>
+            </svg>
+            <span>Veltora</span>
+          </a>
+          <p class="footer-copy">
+            Copyright &copy; 2026 Veltora Ltd.<br />
+            All rights reserved.
+          </p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#contact" class="social-circle" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#contact" class="social-circle" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+            <a href="#contact" class="social-circle" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#contact" class="social-circle" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+     
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="footer-heading">Company</h3>
+          <ul class="footer-links">
+            <li><a href="#features">About us</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact us</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#community">Testimonials</a></li>
+          </ul>
+        </div>
+
+      
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="footer-heading">Support</h3>
+          <ul class="footer-links">
+            <li><a href="#contact">Help center</a></li>
+            <li><a href="#contact">Terms of service</a></li>
+            <li><a href="#contact">Legal</a></li>
+            <li><a href="#contact">Privacy policy</a></li>
+            <li><a href="#contact">Status</a></li>
+          </ul>
+        </div>
+
+       
+        <div class="col-md-4 col-lg-4">
+          <h3 class="footer-heading">Stay up to date</h3>
+          <form action="#contact" class="newsletter-group" aria-label="Newsletter signup">
+            <label for="newsletterEmail" class="visually-hidden">Your email address</label>
+            <input
+              type="email"
+              id="newsletterEmail"
+              class="newsletter-input"
+              placeholder="Your email address"
+              required
+            />
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+              <i class="bi bi-send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  
+  <div id="registerModal" class="css-modal" role="dialog" aria-modal="true" aria-labelledby="registerModalLabel">
+    <a href="#_" class="css-modal-backdrop" aria-label="Close modal"></a>
+    <div class="css-modal-dialog">
+      <div class="modal-header-purple">
+        <h5 id="registerModalLabel">Create your Veltora account</h5>
+        <a href="#_" class="modal-close-link" aria-label="Close">
+          <i class="bi bi-x-lg"></i>
+        </a>
+      </div>
+      <div class="p-4">
+        <form action="#_">
+          <div class="mb-3">
+            <label for="regName" class="form-label fw-medium text-purple-dark">Full Name</label>
+            <input type="text" class="form-control" id="regName" placeholder="e.g. Ayesha Rahman" required />
+          </div>
+          <div class="mb-3">
+            <label for="regEmail" class="form-label fw-medium text-purple-dark">Work Email</label>
+            <input type="email" class="form-control" id="regEmail" placeholder="name@company.com" required />
+          </div>
+          <div class="mb-3">
+            <label for="regOrg" class="form-label fw-medium text-purple-dark">Organization Type</label>
+            <select class="form-select" id="regOrg" required>
+              <option selected disabled value="">Choose an option...</option>
+              <option value="membership">Membership Organisation</option>
+              <option value="association">National Association</option>
+              <option value="club">Club or Group</option>
+              <option value="agency">Digital Agency</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-purple w-100 mt-2">
+            Register Now <i class="bi bi-arrow-right"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+ 
+  <div id="demoModal" class="css-modal" role="dialog" aria-modal="true" aria-labelledby="demoModalLabel">
+    <a href="#_" class="css-modal-backdrop" aria-label="Close modal"></a>
+    <div class="css-modal-dialog">
+      <div class="modal-header-purple">
+        <h5 id="demoModalLabel">Schedule a Live Demo</h5>
+        <a href="#_" class="modal-close-link" aria-label="Close">
+          <i class="bi bi-x-lg"></i>
+        </a>
+      </div>
+      <div class="p-4">
+        <p class="mb-3">
+          See how Veltora streamlines member portals, event bookings, and analytics for your team.
+        </p>
+        <form action="#_">
+          <div class="mb-3">
+            <label for="demoEmail" class="form-label fw-medium text-purple-dark">Work Email</label>
+            <input type="email" class="form-control" id="demoEmail" placeholder="you@organization.com" required />
+          </div>
+          <div class="mb-3">
+            <label for="demoTeam" class="form-label fw-medium text-purple-dark">Community Size</label>
+            <select class="form-select" id="demoTeam">
+              <option value="small">Under 500 members</option>
+              <option value="medium" selected>500 – 5,000 members</option>
+              <option value="large">5,000+ members</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-purple w-100 mt-2">
+            Request Demo <i class="bi bi-calendar2-check"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+ 
+  <div id="storyModal" class="css-modal" role="dialog" aria-modal="true" aria-labelledby="storyModalLabel">
+    <a href="#_" class="css-modal-backdrop" aria-label="Close modal"></a>
+    <div class="css-modal-dialog">
+      <div class="modal-header-purple">
+        <h5 id="storyModalLabel">Veltora Customer Insights</h5>
+        <a href="#_" class="modal-close-link" aria-label="Close">
+          <i class="bi bi-x-lg"></i>
+        </a>
+      </div>
+      <div class="p-4">
+        <p class="mb-3">
+          Organizations migrating to Veltora report an average <strong>3.2x faster renewal turnaround</strong> and save over <strong>14 administrative hours per week</strong> through automated billing, centralized compliance tracking, and real-time analytics.
+        </p>
+        <div class="d-flex justify-content-end gap-2">
+          <a href="#_" class="btn btn-purple-outline">Close</a>
+          <a href="#demoModal" class="btn btn-purple">Book a Demo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
